@@ -1,21 +1,69 @@
-## Hi, I'm Kanan Gabilov 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="Kanan Gabilov. HCI, human–AI interaction and UX. BEU × INHA University, Incheon, South Korea." src="assets/header-light.png" width="100%">
+</picture>
 
-IT student in the **Baku Engineering University × INHA University** dual-degree program, currently on my senior exchange year in Incheon, South Korea.
+<br>
 
-I'm interested in **how people interact with technology**, and especially with AI. I design interfaces, test them with users, and prototype them so they can actually be used.
+IT student in the Baku Engineering University × INHA University dual-degree program, on my senior exchange year in Incheon.
+I design interfaces, test them with people, and prototype them until they actually work. Lately most of that is about how people and AI systems work together.
 
-### 🔭 Focus
-- **Human–computer interaction**: user research, usability, embodied and gesture-based interaction
-- **Human–AI interaction**: how people and AI systems work together
-- **Interaction and UX design**: from research to Figma prototype
+**Focus:** user research and usability · embodied and gesture-based interaction · human–AI interaction · going from research to Figma prototype.
 
-### 🧰 Tools
-- **Design:** Figma · user research · wireframing · prototyping
-- **Code:** Python · C++ · C · HTML/CSS/JavaScript · Kotlin · Django · Git
+<br>
 
-### 🌍 Languages
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/darkscan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/darkscan-dark.png"><img alt="darkscan" src="assets/darkscan-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/darkscan">darkscan</a></b> · Python, scikit-learn
+      <br><sub>Flags manipulative UI copy (fake urgency, low-stock pressure, confirmshaming) and tests what the model really learns.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/air-drum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/air-drum-dark.png"><img alt="air-drum" src="assets/air-drum-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/air-drum">air-drum</a></b> · HTML, Web Audio
+      <br><sub>Turns a phone into a drumstick using motion sensors. Gesture-based interaction in the browser.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/color-family"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/color-family-dark.png"><img alt="color-family" src="assets/color-family-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/color-family">color-family</a></b> · Python, kNN
+      <br><sub>Sorts any color into the family people would name it, and compares RGB, HSV and CIELAB.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/AppointMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/appointme-dark.png"><img alt="AppointMe" src="assets/appointme-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/AppointMe">AppointMe</a></b> · Kotlin, Android
+      <br><sub>Native appointment scheduling app with reminders, calendar, SQLite and Material design.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/shopper-intent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shopper-intent-dark.png"><img alt="shopper-intent" src="assets/shopper-intent-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/shopper-intent">shopper-intent</a></b> · Python, pandas
+      <br><sub>Predicts whether an online store visit ends in a purchase from browsing behaviour.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabilov/hangman-game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hangman-game-dark.png"><img alt="hangman-game" src="assets/hangman-game-light.png" width="100%"></picture></a>
+      <br><b><a href="https://github.com/gabilov/hangman-game">hangman-game</a></b> · JavaScript
+      <br><sub>Browser Hangman with six word categories, in plain HTML, CSS and JavaScript.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### Toolkit
+
+**Design** &nbsp; Figma · user research · wireframing · prototyping
+<br>**Code** &nbsp;&nbsp;&nbsp;&nbsp; Python · C++ · C · HTML/CSS/JavaScript · Kotlin · Django · Git
+
+### Languages
+
 Azerbaijani · Turkish · English · Korean · Russian
 
-### 🔗 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kanan%20Gabilov-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/kanan-gabilov-84742b2b3)
-[![Behance](https://img.shields.io/badge/Behance-Kanan%20Gabilov-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/kanangabilov)
+### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/kanan-gabilov-84742b2b3) &nbsp;·&nbsp; [Behance](https://www.behance.net/kanangabilov)
