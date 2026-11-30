@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img alt="Kanan Gabilov. Human–AI interaction, applied ML and HCI. BEU × INHA University, Incheon, South Korea." src="assets/header-light.png" width="100%">
+  <img alt="Kanan Gabilov. Human–AI interaction, applied ML, HCI. IT student at BEU × INHA University, Incheon." src="assets/header-light.png" width="100%">
 </picture>
 
 <br>
